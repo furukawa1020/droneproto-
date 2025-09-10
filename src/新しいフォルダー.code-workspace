@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../../../../../デスクトップ/新しいフォルダー"
+		},
+		{
+			"name": "dorone",
+			"path": "../../dorone"
+		},
+		{
+			"name": "drone",
+			"path": ".."
+		}
+	],
+	"settings": {}
+}
